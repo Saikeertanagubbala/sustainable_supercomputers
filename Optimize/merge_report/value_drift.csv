@@ -1,0 +1,828 @@
+column,kind,System ID,Name,values_by_year
+Name,descriptive,180013,Dardel CPU,2022: Dardel; 2023: Dardel CPU
+Name,descriptive,180260,Tuwaiq-1,2024: Tuwaiq XGPG; 2025: Tuwaiq-1
+Computer,descriptive,178928,DGX Saturn V,"2021: NVIDIA DGX-1, Xeon E5-2698v4 20C 2.2GHz, Infiniband EDR, NVIDIA Tesla P100; 2022: NVIDIA DGX-1 Volta36, Xeon E5-2698v4 20C 2.2GHz, NVIDIA Tesla V100, Infiniband EDR"
+Computer,descriptive,179908,Toubkal,"2021: PowerEdge C6420, CRC-StackHPC, Xeon Platnium 8276L 28C 2.2GHz, Mellanox InfiniBand HDR100; 2023: PowerEdge C6420, CRC-StackHPC, Xeon Platinum 8276L 28C 2.2GHz, Mellanox InfiniBand HDR100"
+Computer,descriptive,179927,Earth Simulator -SX-Aurora TSUBASA,"2021: SX-Aurora TSUBASA A401-8, Vector Engine Type20B 8C 1.6GHz, Infiniband HDR200; 2022: SX-Aurora TSUBASA B401-8, Vector Engine Type20B 8C 1.6GHz, Infiniband HDR200"
+Computer,descriptive,179940,HiPerGator AI,"2021: NVIDIA DGX A100, AMD EPYC 7742 64C 2.25GHz, NVIDIA A100, Infiniband HDR; 2026: NVIDIA DGX B200, Xeon Platinum 8570 56C 2.1GHz, NVIDIA DGX B200, Infiniband NDR400, RHEL 9.5"
+Computer,descriptive,179972,Perlmutter,"2021: HPE Cray EX235n, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 SXM4 40 GB, Slingshot-10; 2024: HPE Cray EX 235n, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 SXM4 40 GB, Slingshot-11"
+Computer,descriptive,180013,Dardel CPU,"2022: HPE Cray EX, AMD EPYC 7742 64C 2.25GHz, Slingshot-10; 2024: HPE Cray EX, AMD EPYC 7742 64C 2.25GHz, Slingshot-11"
+Computer,descriptive,180047,Frontier,"2022: HPE Cray EX235a, AMD Optimized 3rd Generation EPYC 64C 2GHz, AMD Instinct MI250X, Slingshot-11; 2025: HPE Cray EX235a, AMD Optimized 3rd Generation EPYC 64C 2GHz, AMD Instinct MI250X, Slingshot-11, HPE Cray OS"
+Computer,descriptive,180070,ATOS THX.A.B,"2022: BullSequana XH2000, Xeon Platinum 8358 32C 2.6GHz, NVIDIA A100, Infiniband HDR; 2023: BullSequana XH2000, Xeon Platinum 8358 32C 2.6GHz, NVIDIA A100 SXM4 64 GB, Quad-rail NVIDIA HDR100 Infiniband"
+Computer,descriptive,180072,Rockfish,"2022: ThinkSystem SD530/SR670, Xeon Gold 6248R 24C 3GHz, Infiniband HDR; 2023: ThinkSystem SD530, Xeon Gold 6248R 24C 3GHz, Infiniband HDR"
+Computer,descriptive,180073,Champollion,"2022: Apollo 6500, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 SXM4 80 GB, Mellanox HDR Infiniband; 2025: Apollo 6500, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 SXM4 80 GB, Infiniband HDR, RHEL 8.5"
+Computer,descriptive,180077,ASPIRE 2A (GPU Partition),"2022: HPE Cray EX235n, AMD EPYC 7713 64C 2GHz, NVIDIA A100 SXM4 40 GB, Slingshot-10; 2023: HPE Cray EX235n, Apollo 6500, AMD EPYC 7713 64C 2GHz, NVIDIA A100 SXM4 40 GB, Slingshot-10"
+Computer,descriptive,180081,Underhill,"2022: ThinkSystem SD650-N V2, Xeon Platinum 8380 40C 2.3GHz, Infiniband HDR; 2023: ThinkSystem SD650 V2, Xeon Platinum 8380 40C 2.3GHz, Infiniband HDR"
+Computer,descriptive,180084,Titan,"2022: Apollo 6500, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 SXM4 80 GB, Mellanox HDR Infiniband; 2025: Apollo 6500, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 SXM4 80 GB, Infiniband HDR, RHEL 8.6"
+Computer,descriptive,180090,,"2023: SX-Aurora TSUBASA A412-8, Vector Engine Type10AE 8C 1.58GHz, InfiniBand HDR 100; 2024: SX-Aurora TSUBASA C401-8, Vector Engine Type 30A 16C 1.6GHz, Infiniband NDR200"
+Computer,descriptive,180092,Grete,"2023: MEGWARE GPU Server System, AMD EPYC 7513 32C 2.6GHz, NVIDIA A100 SXM4 80 GB, Infiniband HDR; 2024: MEGWARE GPU Server System, AMD EPYC 7513 32C 2.6GHz, NVIDIA A100 SXM4 40 GB, Infiniband HDR"
+Computer,descriptive,180122,Lucia,"2023: Apollo 6500, AMD EPYC 7513 32C 2.6GHz, NVIDIA A100 SXM4 40 GB, Mellanox HDR Infiniband; 2025: HPE Proliant XL675d Gen10 Plus, AMD EPYC 7513 32C 2.6GHz, NVIDIA A100 SXM4 40 GB, Infiniband HDR, RHEL 8.6"
+Computer,descriptive,180126,Dardel GPU,"2023: HPE Cray EX235a, AMD Optimized 3rd Generation EPYC 64C 2GHz, AMD Instinct MI250X, Slingshot-11; 2025: HPE Cray EX235a, AMD Optimized 3rd Generation EPYC 64C 2GHz, AMD Instinct MI250X, Slingshot-11, HPE Cray OS"
+Computer,descriptive,180161,Marvin (Scalable GPU Partition),"2023: MEGWARE GPU Server System, AMD EPYC 7713 64C 2GHz, NVIDIA A100 SXM4 80 GB, Infiniband NDR; 2024: MEGWARE GPU Server System, AMD EPYC 7713 64C 2GHz, NVIDIA A100 SXM4 80 GB, Infiniband NDR200"
+Computer,descriptive,180170,Pegasus,"2023: NEC LX 102Bk-6, Xeon Platinum 8468 48C 2.1GHz, NVIDIA H100 80GB PCIe, Infiniband NDR; 2024: NEC LX 102Bk-6, Xeon Platinum 8468 48C 2.1GHz, NVIDIA H100 PCIe 80 GB, Infiniband NDR 200; 2025: NEC LX 102Bk-6, Xeon Platinum 8468 48C 2.1GHz, NVIDIA H100 PCIe 80GB, Infiniband NDR200, Ubuntu 22.04"
+Computer,descriptive,180177,Molecular Simulator,"2023: Apollo 6500, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100, InfiniBand HDR 100; 2024: Apollo 2000 Gen10 Plus, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100, InfiniBand HDR 100"
+Computer,descriptive,180203,Clementina XXI,"2024: Lenovo ThinkSystem SD650 V3, Xeon Max 9462 32C 2.7GHz, Infiniband NDR 400; 2025: ThinkSystem SD650-I V3, Xeon Max 9462 32C 2.7GHz, Infiniband NDR, Intel GPU Max 1550, RHEL"
+Computer,descriptive,180205,Helios CPU,"2024: HPE Cray EX, AMD EPYC 9654 96C 2.4GHz, Slingshot-11; 2026: HPE Cray EX, AMD EPYC 9654 96C 2.4GHz, Slingshot-11, HPE Cray OS"
+Computer,descriptive,180227,Sol,"2024: PowerEdge XE8545, AMD EPYC 7413 24C 2.65GHz, NVIDIA A100 SXM4 80 GB, MT28908 ConnectX-6 200 Gib/s; 2025: PowerEdge XE8545, AMD EPYC 7413 24C 2.65GHz, NVIDIA A100 SXM4 80 GB, MT28908 ConnectX-6 200 Gib/s, Rocky Linux 8"
+Computer,descriptive,180229,UltraViolet,"2024: PowerEdge R750XA, AMD EPYC 7402 24C 2.8GHz, NVIDIA Tesla A100 80G, Mellanox HDR Infiniband; 2025: NVIDIA DGX H100, Xeon Platinum 8480C 56C 3.8GHz, NVIDIA H100 80GB, Mellanox HDR Infiniband, Ubuntu 22.04"
+Computer,descriptive,180231,LLNL/NNSA CTS-2 Bengal,"2024: DELL PowerEdge C6620, Xeon Platinum 8480+ 56C 2GHz, Cornelis Networks Omni-Path; 2025: DELL PowerEdge C6620, Xeon Platinum 8480+ 56C 2GHz, Cornelis Networks Omni-Path, Linux/TOSS"
+Computer,descriptive,180232,Spartan GPU Partitions,"2024: PowerEdge R750XA, Xeon Gold 6326 16C 2.9GHz, NVIDIA Tesla A100 80G, 100G Ethernet; 2025: PowerEdge R750XA, Intel Xeon Platinum 8462Y+ 32C 2.8GHz, NVIDIA H100 PCIe 80GB, 100G Ethernet, RHEL 7.4"
+Computer,descriptive,180233,SNL CTS-2 Stout,"2024: PowerEdge C6220, Xeon Platinum 8480+ 56C 2GHz, Dual-rail Intel Omni-Path; 2025: PowerEdge C6220, Xeon Platinum 8480+ 56C 2GHz, Cornelis Networks Omni-Path, Linux/TOSS"
+Computer,descriptive,180241,Joule 3.0,"2024: Gigabit R283/R183/G593, AMD EPYC 9534 64C 2.45GHz, Infiniband; 2025: Gigabyte R283/R183/G593, AMD EPYC 9534 64C 2.45GHz, Infiniband"
+Computer,descriptive,180259,Alps,"2024: HPE Cray EX254n, NVIDIA Grace 72C 3.1GHz, NVIDIA GH200 Superchip, Slingshot-11; 2025: HPE Cray EX254n, NVIDIA Grace 72C 3.1GHz, NVIDIA GH200 Superchip, Slingshot-11, HPE Cray OS"
+Computer,descriptive,180268,TSUBAME4.0,"2024: HPE Cray XD665, AMD EPYC 9654 96C 2.4GHz, NVIDIA H100 SXM5 94 GB, Infiniband NDR200; 2025: HPE Cray XD665, AMD EPYC 9654 96C 3.55GHz, Nvidia H100 SXM5 94Gb, Infiniband NDR200, Redhat Linux"
+Computer,descriptive,180271,CEA-HE,"2024: BullSequana XH3000, Grace Hopper Superchip 72C 3GHz, NVIDIA GH200 Superchip, Quad-Rail BXI v2; 2025: BullSequana XH3000, GH Superchip 72C 3GHz, NVIDIA GH200 Superchip, Quad-Rail BXI v2, Linux"
+Computer,descriptive,180275,Deucalion,"2024: PRIMEHPC FX700, Fujitsu A64FX 48C 2GHz, InfiniBand HDR100; 2026: PRIMEHPC FX700, Fujitsu A64FX 48C 2GHz, InfiniBand HDR100, Rocky Linux 8.5"
+Computer,descriptive,180284,rzAdams,"2024: HPE Cray EX255a, AMD 4th Gen EPYC 24C 1.8GHz, AMD Instinct MI300A, Slingshot-11; 2025: HPE Cray EX255a, AMD 4th Gen EPYC 24C 1.8GHz, AMD Instinct MI300A, Slingshot-11, TOSS"
+Computer,descriptive,180286,CLAIX-2023 (CPU segment),"2024: NEC HPC1808Rk-2 DLC, Xeon Platinum 8468 48C 2.1GHz, Infiniband NDR; 2025: NEC HPC1808Rk-2 DLC, Xeon Platinum 8468 48C 2.1GHz, Infiniband NDR, Rocky Linux 8"
+Computer,descriptive,180291,kakaocloud,"2024: Supermicro AS-4124GO-NART, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 80GB, InfiniBand HDR200; 2025: Supermicro AS-4124GO-NART, AMD EPYC 7763 64C 2.45GHz, NVIDIA A100 80GB, Infiniband HDR200, Ubuntu 22.04.3 LTS"
+Computer,descriptive,180292,kakaocloud,"2024: KR6288V2 Cluster, Xeon Platinum 8358 32C 2.6GHz, NVIDIA A100 80GB, Infiniband HDR200; 2025: SP7-2608WG Cluster, Xeon Platinum 8358 32C 2.6GHz, NVIDIA A100 80GB, Infiniband HDR200, Ubuntu 22.04.3 LTS"
+Computer,descriptive,180295,CLAIX-2023 (GPU segment),"2024: NEC HPC12G4Rk-3 DLC, Xeon Platinum 8468 48C 2.1GHz, NVIDIA H100, Infiniband NDR; 2025: NEC HPC12G4Rk-3 DLC, Xeon Platinum 8468 48C 2.1GHz, NVIDIA H100, Infiniband NDR, Rocky Linux 8"
+Computer,descriptive,180339,GMO GPU Cloud,"2025: PowerEdge XE9680, Xeon Platinum 8480+ 56C 2GHz, NVIDIA H200, NVIDIA Spectrum-X Ethernet, Ubuntu 22.04.4 LTS; 2026: PowerEdge XE9640, Xeon Platinum 8480L 56C 2GHz, NVIDIA Tesla GP100, NVIDIA Spectrum-X Ethernet, Ubuntu 22.04.4 LTS"
+Computer,descriptive,180344,Kuma,"2025: ThinkSystem SR675 V3, AMD EPYC 9334 32C 2.7GHz, NVIDIA H100, ConnectX-7 Infiniband, Red Hat Enterprise Linux; 2026: ThinkSystem SR675 V3, AMD EPYC 9334 32C 2.7GHz, NVIDIA H100, ConnectX-7 Infiniband, RHEL 9"
+Computer,descriptive,180350,ARF ACC,"2025: ThinkSystem SD650-N V3, Xeon Gold 6548Y+ 32C 2.5GHz, NVIDIA H100 80GB HBM3, Infiniband NDR200, Rocky Linux 9.4; 2026: ThinkSystem SD650-N V3, Xeon Gold 6548Y+ 32C 2.5GHz, NVIDIA H100/H200, Infiniband NDR200, Rocky Linux 9.4"
+Computer,descriptive,180368,PITAGORA CPU,"2025: ThinkSystem SD665-N V3, AMD EPYC 9745 128C 2.4GHz, Infiniband NDR200, Linux; 2026: ThinkSystem SD665 V3, AMD EPYC 9745 128C 2.4GHz, Infiniband NDR200, Linux"
+Site,descriptive,179912,Guru,2021: Korean Meteorological Administration; 2022: Korea Meteorological Administration
+Site,descriptive,179967,Pioneer-WUS2,2021: Azure West US 2; 2024: Microsoft Azure
+Site,descriptive,179968,Pioneer-WEU,2021: Azure West Europe; 2024: Microsoft Azure
+Site,descriptive,179969,Pioneer-EUS,2021: Azure East US; 2024: Microsoft Azure
+Site,descriptive,179970,Pioneer-SCUS,2021: Azure South Central US; 2024: Microsoft Azure
+Site,descriptive,180024,Voyager-EUS2,2022: Azure East US 2; 2024: Microsoft Azure
+Site,descriptive,180071,Noctua 2,2022: Universitaet Paderborn – PC2; 2023: Universitaet Paderborn - PC2
+Site,descriptive,180084,Titan,2022: SKT; 2023: SK Telecom
+Site,descriptive,180171,Explorer-WUS3,2023: West US3; 2024: Microsoft Azure
+Site,descriptive,180268,TSUBAME4.0,"2024: GSIC Center, Tokyo Institute of Technology; 2025: CII, Institute of Science Tokyo"
+Manufacturer,descriptive,177824,Piz Daint,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178083,Palmetto2,2023: DELL EMC; 2025: DELL
+Manufacturer,descriptive,178431,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178432,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178445,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178447,Excalibur,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178448,Beskow,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178451,Piz Daint Multicore,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178515,Shaheen II,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178519,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178556,Abel,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178567,Mistral,2021: Atos; 2024: EVIDEN
+Manufacturer,descriptive,178606,Makman-2,2021: Dell EMC; 2022: DELL EMC
+Manufacturer,descriptive,178610,Trinity,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178749,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178751,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178752,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178924,Cori,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178925,,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178926,Theta,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,178927,Camphor 2,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179045,Stampede2,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179092,occigen2,2021: Atos; 2024: EVIDEN
+Manufacturer,descriptive,179100,ONYX,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179409,Damson,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179411,JOLIOT-CURIE SKL,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179412,Tera-1000-2,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179416,Pratyush,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179417,JFRS-1,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179418,Mihir,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179419,ATERUI II,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179421,Nurion,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179424,JUWELS Module 1,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179437,Makman-3,2021: Dell EMC; 2022: DELL EMC
+Manufacturer,descriptive,179577,Cumulus,2021: Dell EMC; 2022: DELL EMC
+Manufacturer,descriptive,179595,,2021: Huawei; 2023: xFusion
+Manufacturer,descriptive,179605,Béluga,2021: Dell EMC; 2022: DELL EMC
+Manufacturer,descriptive,179607,Frontera,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179681,Fênix,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179690,Orion,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179700,JOLIOT-CURIE ROME,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179702,Lise,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179853,Belenos,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179854,Atlas,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179855,MAHTI,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179856,HPC5,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179859,Cedar (GPU),2021: ACTION; 2026: DELL
+Manufacturer,descriptive,179861,Betzy,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179862,Banting,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179863,Daley,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179864,Hera,2021: Cray/HPE; 2022: HPE
+Manufacturer,descriptive,179877,davinci-1,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179882,Ohtaka,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179883,Emmy+,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179892,Taranis,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179893,Spartan2,2021: Atos; 2024: EVIDEN
+Manufacturer,descriptive,179894,JUWELS Booster Module,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179899,CRONOS,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179901,PARAM Siddhi-AI,2021: Atos; 2024: EVIDEN
+Manufacturer,descriptive,179904,Expanse,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179905,Grace,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179908,Toubkal,2021: Dell EMC; 2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,179932,MeluXina - Accelerator Module,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179935,Spartan3,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179936,VEGA HPC CPU,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179937,VEGA HPC GPU,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179941,Dragão,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179947,JURECA Data Centric Module,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179948,Discoverer,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179950,CEA-HFi,2021: Atos; 2024: EVIDEN
+Manufacturer,descriptive,179953,Berzelius,2021: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,179964,MeluXina - Cluster Module,2021: Atos; 2024: EVIDEN
+Manufacturer,descriptive,180014,Topaze-cpu,2022: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180015,Topaze-gpu,2022: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180018,"DiRAC, Tursa",2022: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180031,CEA-HF,2022: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180032,Narval (GPU),2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180039,Levante,2022: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180040,Rattler,2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180070,ATOS THX.A.B,2022: Atos; 2024: EVIDEN
+Manufacturer,descriptive,180071,Noctua 2,2022: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180085,Anvil,2022: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180127,Pégaso,2023: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180128,Leonardo,2023: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180132,Berzelius2,2023: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180137,Barnard,2023: Atos; 2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180162,Alex6,2023: Atos; 2024: EVIDEN
+Manufacturer,descriptive,180173,Gaia,2023: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180174,Gemini,2023: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180176,Conesus,2023: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180202,Dawn,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180204,Leonardo-CPU,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180211,HPCF-AD,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180212,HPCF-AC,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180213,HPCF-AB,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180214,HPCF-AA,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180225,Improv,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180227,Sol,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180228,LLNL CTS-2 Dane,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180229,UltraViolet,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180231,LLNL/NNSA CTS-2 Bengal,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180232,Spartan GPU Partitions,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180233,SNL CTS-2 Stout,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180238,MareNostrum 5 ACC,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180260,Tuwaiq-1,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180262,SNL/NNSA CTS-2 Amber,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180271,CEA-HE,2024: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180272,Lem,2024: DELL EMC; 2025: DELL
+Manufacturer,descriptive,180292,kakaocloud,2024: Aivres Systems; 2025: eSlim Korea
+Manufacturer,descriptive,180294,Virga,2024: Netweb Technologies; 2025: DELL
+Manufacturer,descriptive,180304,Jean Zay H100,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180305,Santos Dumont,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180306,Arka AI/ML,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180311,ROMEO-2025,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180327,Arunika,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180328,Arka,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180355,AMD Ouranos,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180357,JUPITER Booster,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180358,Viper-GPU,2025: EVIDEN; 2026: Bull
+Manufacturer,descriptive,180375,Berzelius3,2025: EVIDEN; 2026: Bull
+Year,descriptive,178928,DGX Saturn V,2021: 2016; 2022: 2018
+Year,descriptive,179940,HiPerGator AI,2021: 2021; 2026: 2025
+Year,descriptive,179959,Aitken,2021: 2020; 2022: 2022
+Year,descriptive,180033,Snellius Phase 1 GPU,2022: 2021; 2023: 2022
+Year,descriptive,180039,Levante,2022: 2021; 2023: 2022
+Year,descriptive,180048,LUMI,2022: 2022; 2023: 2023
+Year,descriptive,180084,Titan,2022: 2022; 2023: 2023; 2025: 2024
+Year,descriptive,180090,,2023: 2022; 2024: 2023
+Year,descriptive,180229,UltraViolet,2024: 2018; 2025: 2024
+Segment,descriptive,180171,Explorer-WUS3,2023: Others; 2024: Vendor
+Architecture,descriptive,180077,ASPIRE 2A (GPU Partition),2022: MPP; 2023: Cluster
+Processor,descriptive,179866,LLNL Ruby,2021: Xeon Platnium 8276L 28C 2.2GHz; 2023: Xeon Platinum 8276L 28C 2.2GHz
+Processor,descriptive,179908,Toubkal,2021: Xeon Platnium 8276L 28C 2.2GHz; 2023: Xeon Platinum 8276L 28C 2.2GHz
+Processor,descriptive,179940,HiPerGator AI,2021: AMD EPYC 7742 64C 2.25GHz; 2026: Xeon Platinum 8570 56C 2.1GHz
+Processor,descriptive,179959,Aitken,2021: Xeon Gold 6248 20C 2.5GHz; 2022: AMD EPYC 7742 64C 2.25GHz
+Processor,descriptive,180087,Henri,2023: Intel Xeon Platinum 8362 32C 2.8GHz; 2025: Xeon Platinum 8362 32C 2.8GHz
+Processor,descriptive,180090,,2023: Vector Engine Type10AE 8C 1.58GHz; 2024: Vector Engine Type 30A 16C 1.6GHz
+Processor,descriptive,180120,Dream-AI,2023: Xeon Platinum 8358 32C 2.6GHz; 2025: Intel Xeon Gold 6330 28C 2GHz
+Processor,descriptive,180229,UltraViolet,2024: AMD EPYC 7402 24C 2.8GHz; 2025: Xeon Platinum 8480C 56C 3.8GHz
+Processor,descriptive,180260,Tuwaiq-1,2024: Intel Xeon Platinum 8462Y+ 32C 2.8GHz; 2025: Xeon Platinum 8462Y+ 32C 2.8GHz
+Processor,descriptive,180268,TSUBAME4.0,2024: AMD EPYC 9654 96C 2.4GHz; 2025: AMD EPYC 9654 96C 3.55GHz
+Processor,descriptive,180269,JEDI,2024: Grace Hopper Superchip 72C 3GHz; 2025: GH Superchip 72C 3GHz
+Processor,descriptive,180271,CEA-HE,2024: Grace Hopper Superchip 72C 3GHz; 2025: GH Superchip 72C 3GHz
+Processor,descriptive,180272,Lem,2024: Intel Xeon Platinum 8462Y+ 32C 2.8GHz; 2025: Xeon Platinum 8462Y+ 32C 2.8GHz
+Processor,descriptive,180339,GMO GPU Cloud,2025: Xeon Platinum 8480+ 56C 2GHz; 2026: Xeon Platinum 8480L 56C 2GHz
+Processor Technology,descriptive,179940,HiPerGator AI,2021: AMD Zen-2 (Rome); 2026: Intel Emerald Rapids
+Processor Technology,descriptive,179959,Aitken,2021: Intel Cascade lake; 2022: AMD Zen-2 (Rome)
+Processor Technology,descriptive,180081,Underhill,2022: Intel Skylake; 2023: Intel Ice Lake
+Processor Technology,descriptive,180082,Robert,2022: Intel Skylake; 2023: Intel Ice Lake
+Processor Technology,descriptive,180229,UltraViolet,2024: AMD Zen-2 (Rome); 2025: Intel Sapphire Rapids
+Operating System,descriptive,178928,DGX Saturn V,2021: Ubuntu 14.04; 2022: Ubuntu
+Operating System,descriptive,179880,Hawk,2021: CentOS Linux 8.1; 2022: Tri-Lab Operating System
+Operating System,descriptive,179900,Alps,2021: Cray OS; 2022: HPE Cray OS
+Operating System,descriptive,179940,HiPerGator AI,2021: Red Hat Enterprise Linux; 2023: Ubuntu 20.04.2 LTS; 2026: RHEL 9.5
+Operating System,descriptive,179944,Cactus,2021: Cray OS; 2022: HPE Cray OS
+Operating System,descriptive,179945,Dogwood,2021: Cray OS; 2022: HPE Cray OS
+Operating System,descriptive,179953,Berzelius,2021: Red Hat Enterprise Linux; 2023: Ubuntu 20.04.2 LTS
+Operating System,descriptive,179959,Aitken,2021: SLES12; 2022: Tri-Lab Operating System
+Operating System,descriptive,179972,Perlmutter,2021: Cray Linux Environment; 2022: HPE Cray OS
+Operating System,descriptive,180050,rzVernal,2022: HPE Cray OS; 2025: TOSS 4 Linux
+Operating System,descriptive,180052,Tioga,2022: HPE Cray OS; 2025: TOSS 4 Linux
+Operating System,descriptive,180057,Tenaya,2022: HPE Cray OS; 2025: TOSS 4 Linux
+Operating System,descriptive,180073,Champollion,2022: RHEL 8.5; 2023: RHEL 8.4
+Operating System,descriptive,180084,Titan,2022: RHEL 8.5; 2023: RHEL 8.4; 2025: RHEL 8.6
+Operating System,descriptive,180092,Grete,2023: Rocky Linux 8.4; 2024: Rocky Linux 8.6
+Operating System,descriptive,180132,Berzelius2,2023: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180137,Barnard,2023: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180170,Pegasus,2023: Ubuntu 20.04; 2025: Ubuntu 22.04
+Operating System,descriptive,180172,,2023: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180204,Leonardo-CPU,2024: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180221,,2024: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180229,UltraViolet,2024: Redhat 7.9; 2025: Ubuntu 22.04
+Operating System,descriptive,180232,Spartan GPU Partitions,2024: RHEL 9.2; 2025: RHEL 7.4
+Operating System,descriptive,180259,Alps,2024: Linux; 2025: HPE Cray OS
+Operating System,descriptive,180284,rzAdams,2024: RHEL 8.9; 2025: TOSS
+Operating System,descriptive,180320,Honhai Super AI Computing Center 1,2025: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180344,Kuma,2025: Red Hat Enterprise Linux; 2026: RHEL 9
+Operating System,descriptive,180355,AMD Ouranos,2025: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180357,JUPITER Booster,2025: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Operating System,descriptive,180358,Viper-GPU,2025: RedHat Enterprise Linux; 2026: Red Hat Enterprise Linux
+Accelerator/Co-Processor,descriptive,178928,DGX Saturn V,2021: NVIDIA Tesla P100; 2022: NVIDIA Tesla V100
+Accelerator/Co-Processor,descriptive,179932,MeluXina - Accelerator Module,2021: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,179940,HiPerGator AI,2021: NVIDIA A100; 2026: NVIDIA DGX B200
+Accelerator/Co-Processor,descriptive,179947,JURECA Data Centric Module,2021: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,179955,MTS GROM,2021: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,179960,NVIDIA Cambridge-1 DGX SuperPOD,2021: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,179965,HoreKa-Green,2021: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,180018,"DiRAC, Tursa",2022: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,180024,Voyager-EUS2,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180028,Christofari Neo,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180029,Chervonenkis,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180030,Lyapunov,2022: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,180034,Tethys,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180035,Grace-GPU,2022: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,180037,Galushkin,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180040,Rattler,2022: NVIDIA A100 40GB; 2023: NVIDIA Tesla A100 40G
+Accelerator/Co-Processor,descriptive,180041,SSC-21,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180042,SSC-21 Scalable Module,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180046,Wilkes-3,2022: NVIDIA A100 80GB​; 2023: NVIDIA Tesla A100 80G
+Accelerator/Co-Processor,descriptive,180070,ATOS THX.A.B,2022: NVIDIA A100; 2023: NVIDIA A100 SXM4 64 GB
+Accelerator/Co-Processor,descriptive,180092,Grete,2023: NVIDIA A100 SXM4 40 GB; 2024: NVIDIA A100 SXM4 80 GB
+Accelerator/Co-Processor,descriptive,180170,Pegasus,2023: NVIDIA H100; 2024: NVIDIA H100 PCIe 80GB
+Accelerator/Co-Processor,descriptive,180229,UltraViolet,2024: NVIDIA Tesla A100 80G; 2025: NVIDIA H100 80GB
+Accelerator/Co-Processor,descriptive,180232,Spartan GPU Partitions,2024: NVIDIA Tesla A100 80G; 2025: NVIDIA H100 PCIe 80GB
+Accelerator/Co-Processor,descriptive,180303,Helma,2025: NVIDIA H200 SXM5 141 GB; 2026: Nvidia H100 SXM5 94Gb
+Accelerator/Co-Processor,descriptive,180339,GMO GPU Cloud,2025: NVIDIA H200; 2026: NVIDIA Tesla GP100
+Accelerator/Co-Processor,descriptive,180350,ARF ACC,2025: NVIDIA H100 80GB HBM3; 2026: NVIDIA H100/H200
+Processor Generation,descriptive,178930,Mogon II,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179067,MareNostrum,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179386,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179408,Niagara,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179411,JOLIOT-CURIE SKL,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179414,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179415,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179417,JFRS-1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179419,ATERUI II,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179423,COBRA,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179424,JUWELS Module 1,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179425,PAI-ASystem,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179426,Mustang,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179427,Koehr,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179428,Gaffney,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179429,ITO - Subsystem A,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179437,Makman-3,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179440,PAI-BSystem,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179444,HPC4,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179445,Grand Chariot,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179535,CTcluster,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179566,SuperMUC-NG,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179569,Gaïa,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179576,Tetralith,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179577,Cumulus,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179589,Electra,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179590,Taiwania 2,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179595,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179598,Eagle,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179599,Joule 2.0,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179604,PupMaya,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179605,Béluga,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179610,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179649,K1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179650,J1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179651,I1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179652,H1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179653,G1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179654,F1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179655,E1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179656,D1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179657,C1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179658,B1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179660,A1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179661,JD I1,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179671,bsystem,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179672,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179677,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179678,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179681,Fênix,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179682,CLAIX (2018),2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179690,Orion,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179691,DGX SuperPOD,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179695,MagicCube3,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179696,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179697,VSC-4,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179698,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179700,JOLIOT-CURIE ROME,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179729,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179730,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179731,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179732,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179734,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179736,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179737,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179741,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179745,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179746,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179747,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179748,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179749,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179750,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179755,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179756,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179759,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179760,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179761,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179762,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179763,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179764,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179765,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179766,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179767,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179768,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179775,Hypercluster,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179777,SNL/NNSA CTS-1 Attaway,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179778,Christofari,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179783,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179784,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179785,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179786,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179790,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179791,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179795,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179797,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179798,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179803,Artemis,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179815,,2021: Xeon Silver; 2023: Xeon Silver (Skylake)
+Processor Generation,descriptive,179816,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179817,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179818,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179819,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179820,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179823,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179824,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179825,,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,179832,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179834,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179838,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179839,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179840,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179842,Selene,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179843,Freeman,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179844,Betty,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179850,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179853,Belenos,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179855,MAHTI,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179859,Cedar (GPU),2021: Xeon Silver; 2023: Xeon Silver (Skylake)
+Processor Generation,descriptive,179861,Betzy,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179862,Banting,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179863,Daley,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179864,Hera,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179874,,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179877,davinci-1,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179880,Hawk,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179882,Ohtaka,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179886,ZZ1,2021: Xeon Silver; 2023: Xeon Silver (Skylake)
+Processor Generation,descriptive,179888,ZZ3,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179889,ZZ4,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179890,ZZ5,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179892,Taranis,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179893,Spartan2,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179894,JUWELS Booster Module,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179898,ZZ2,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179900,Alps,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179901,PARAM Siddhi-AI,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179904,Expanse,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179910,NVIDIA DGX SuperPOD,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179912,Guru,2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179913,Raven,2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179914,HoreKa-Blue,2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179925,Narwhal,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179926,"Karolina, CPU partition",2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179929,Ghawar-1,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179931,IARA,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179932,MeluXina - Accelerator Module,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179933,Raven-GPU,2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179934,SQUID - CPU Nodes,2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179935,Spartan3,2021: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,179936,VEGA HPC CPU,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179937,VEGA HPC GPU,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179939,BioHive-1,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179940,HiPerGator AI,2021: AMD Rome; 2023: AMD Zen-2 (Rome); 2026: Xeon Platinum 85xx (Emerald Rapids)
+Processor Generation,descriptive,179942,AlphaCentauri,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179944,Cactus,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179945,Dogwood,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179947,JURECA Data Centric Module,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179948,Discoverer,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179949,Big Red 200,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179950,CEA-HFi,2021: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,179953,Berzelius,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179954,ABCI 2.0,2021: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,179955,MTS GROM,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179959,Aitken,2021: Xeon Gold 62xx (Cascade Lake); 2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179960,NVIDIA Cambridge-1 DGX SuperPOD,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179963,Wisteria/BDEC-01 (Aquarius),2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179964,MeluXina - Cluster Module,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179965,HoreKa-Green,2021: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,179967,Pioneer-WUS2,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179968,Pioneer-WEU,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179969,Pioneer-EUS,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179970,Pioneer-SCUS,2021: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,179972,Perlmutter,2021: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,179974,Amazon EC2 Instance Cluster us-east-1a,2021: Xeon Platinum; 2023: Xeon Platinum (Skylake)
+Processor Generation,descriptive,180012,Warhawk,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180013,Dardel CPU,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180014,Topaze-cpu,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180015,Topaze-gpu,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180016,Polaris,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180017,Agate,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180018,"DiRAC, Tursa",2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180019,Setonix,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180020,"Big Red 200, GPU Partition",2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180021,,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180023,Maru,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180024,Voyager-EUS2,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180026,"Karolina, GPU partition",2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180027,Snellius Phase 1 CPU,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180028,Christofari Neo,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180029,Chervonenkis,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180030,Lyapunov,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180031,CEA-HF,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180032,Narval (GPU),2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180033,Snellius Phase 1 GPU,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180034,Tethys,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180036,ARCHER2,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180037,Galushkin,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180038,CARO,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180039,Levante,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180040,Rattler,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180041,SSC-21,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180042,SSC-21 Scalable Module,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180045,LUMI-C,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180046,Wilkes-3,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180047,Frontier,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180048,LUMI,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180049,NA-J2,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180050,rzVernal,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180051,Adastra,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180052,Tioga,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180053,Frontier TDS,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180054,Phoenix - 2022,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180055,Athena,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180056,VSC-5,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180057,Tenaya,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180069,Alvis,2022: Xeon Gold; 2023: Xeon Gold (Skylake)
+Processor Generation,descriptive,180070,ATOS THX.A.B,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180071,Noctua 2,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180073,Champollion,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180074,Fritz,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180075,Alex,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180076,HSUper,2022: Xeon® Platinum 83xx (Ice Lake); 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180077,ASPIRE 2A (GPU Partition),2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180078,ASPIRE 2A (CPU Partition),2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180079,Komondor,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180080,alpha ONE,2022: AMD Rome; 2023: AMD Zen-2 (Rome)
+Processor Generation,descriptive,180081,Underhill,2022: Xeon Platinum; 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180082,Robert,2022: Xeon Platinum; 2023: Xeon Platinum 83xx (Ice Lake)
+Processor Generation,descriptive,180083,,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180084,Titan,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180085,Anvil,2022: AMD Milan; 2023: AMD Zen-3 (Milan)
+Processor Generation,descriptive,180120,Dream-AI,2023: Xeon Platinum 83xx (Ice Lake); 2025: Xeon Gold 63xx (Ice Lake)
+Processor Generation,descriptive,180229,UltraViolet,2024: AMD Zen-2 (Rome); 2025: Xeon Platinum (Sapphire Rapids)
+System Model,descriptive,178928,DGX Saturn V,2021: NVIDIA DGX-1; 2022: NVIDIA DGX-1 Volta36
+System Model,descriptive,179940,HiPerGator AI,2021: NVIDIA DGX A100; 2026: NVIDIA DGX B200
+System Model,descriptive,179972,Perlmutter,2021: HPE Cray EX235n; 2023: HPE Cray EX 235n
+System Model,descriptive,180020,"Big Red 200, GPU Partition",2022: HPE Cray EX235n; 2023: HPE Cray EX 235n
+System Model,descriptive,180077,ASPIRE 2A (GPU Partition),2022: HPE Cray EX235n; 2023: Apollo 6500 XL675d
+System Model,descriptive,180081,Underhill,2022: ThinkSystem SD650-N V2; 2023: ThinkSystem SD650 V2
+System Model,descriptive,180082,Robert,2022: ThinkSystem SD650-N V2; 2023: ThinkSystem SD650 V2
+System Model,descriptive,180122,Lucia,2023: Apollo 6500; 2025: HPE Proliant XL675d Gen10 Plus
+System Model,descriptive,180136,Lichtenberg II (Phase 2),2023: Lenovo ThinkSystem SD650 V3; 2025: ThinkSystem SD650 V3
+System Model,descriptive,180140,NA8B,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180141,NA8A,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180142,NA9B,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180143,NA9A,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180144,NA9,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180145,NA8,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180146,NA8,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180147,NA7A,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180148,NA6B,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180149,NA6A,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180150,NA7,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180151,NA6,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180152,NA5,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180153,NA4,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180154,NA2C,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180156,NA2B,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180157,NA2,2023: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180158,NA1,2023: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180160,Geely Wise Star-Dubhe,2023: Lenovo ThinkSystem SD650 V3; 2025: ThinkSystem SD650 V3
+System Model,descriptive,180164,UltraViolet,2023: PowerEdge R750XA Server; 2024: PowerEdge R750XA
+System Model,descriptive,180186,NA5A,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180189,NA4A,2024: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180197,NA10B,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180198,NA10A,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180199,NA10,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180201,SPR-HBM,2024: Lenovo ThinkSystem SD650 V3; 2025: ThinkSystem SD650 V3
+System Model,descriptive,180203,Clementina XXI,2024: Lenovo ThinkSystem SD650 V3; 2025: ThinkSystem SD650-I V3
+System Model,descriptive,180229,UltraViolet,2024: PowerEdge R750XA; 2025: NVIDIA DGX H100
+System Model,descriptive,180241,Joule 3.0,2024: Gigabit R283/R183/G593; 2025: Gigabyte R283/R183/G593
+System Model,descriptive,180247,NA8Z,2024: Lenovo ThinkSystem SR650 V2; 2025: ThinkSystem SR650 V2
+System Model,descriptive,180248,NA9Z,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180249,NA13A,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180250,NA13,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180251,NA12A,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180252,NA12,2024: Lenovo ThinkSystem SR665 V2; 2025: ThinkSystem SR665 V2
+System Model,descriptive,180292,kakaocloud,2024: KR6288V2 Cluster; 2025: SP7-2608WG Cluster
+System Model,descriptive,180334,IronMan,2025: PowerEdge XE9680; 2026: Dell PowerEdge XE9680
+System Model,descriptive,180335,Medusa,2025: PowerEdge XE9680; 2026: Dell PowerEdge XE9680
+System Model,descriptive,180337,Israel-1,2025: PowerEdge XE9680; 2026: Dell PowerEdge XE9680
+System Model,descriptive,180339,GMO GPU Cloud,2025: PowerEdge XE9680; 2026: PowerEdge XE9640
+System Model,descriptive,180341,NHN CLOUD GWANGJU AI,2025: PowerEdge XE9680; 2026: Dell PowerEdge XE9680
+System Model,descriptive,180344,Kuma,2025: ThinkSystem SR675 V3; 2026: Lenovo ThinkSystem SR675 V3
+System Model,descriptive,180368,PITAGORA CPU,2025: ThinkSystem SD665-N V3; 2026: ThinkSystem SD665 V3
+System Model,descriptive,180371,Cycloud ML Platform,2025: PowerEdge XE9680; 2026: Dell PowerEdge XE9680
+System Model,descriptive,180379,Hopper NUS,2025: PowerEdge XE9680; 2026: Dell PowerEdge XE9680
+System Family,descriptive,178534,Prometheus,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179027,Biowulf,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179110,QURIOSITY,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179565,Astra,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179603,TX-GAIA (Green AI Accelerator),2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179604,PupMaya,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179696,,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179698,,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179849,Roxy,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179880,Hawk,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179926,"Karolina, CPU partition",2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,179959,Aitken,2021: HP Apollo; 2022: HPE Apollo
+System Family,descriptive,180077,ASPIRE 2A (GPU Partition),2022: HPE Cray EX; 2023: HPE Apollo
+System Family,descriptive,180122,Lucia,2023: HPE Apollo; 2025: HPE Proliant
+System Family,descriptive,180229,UltraViolet,2024: Dell PowerEdge Cluster; 2025: NVIDIA DGX
+System Family,descriptive,180292,kakaocloud,2024: Aivres Systems Cluster; 2025: eSlim Cluster
+Interconnect,descriptive,179601,Puhti,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179700,JOLIOT-CURIE ROME,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179827,,2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179843,Freeman,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179853,Belenos,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179855,MAHTI,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179857,Lichtenberg II (Phase 1),2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179870,,2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179873,,2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179885,Dammam-7,2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179892,Taranis,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179902,Taiwania 3,2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179905,Grace,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179906,Phoenix,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179908,Toubkal,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179913,Raven,2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179926,"Karolina, CPU partition",2021: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,179935,Spartan3,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179936,VEGA HPC CPU,2021: Mellanox InfiniBand HDR100; 2022: InfiniBand HDR100
+Interconnect,descriptive,179940,HiPerGator AI,2021: Infiniband HDR; 2026: Infiniband NDR400
+Interconnect,descriptive,179959,Aitken,2021: Infiniband EDR/HDR; 2022: Mellanox HDR Infiniband
+Interconnect,descriptive,179972,Perlmutter,2021: Slingshot-10; 2024: Slingshot-11
+Interconnect,descriptive,180013,Dardel CPU,2022: Slingshot-10; 2024: Slingshot-11
+Interconnect,descriptive,180070,ATOS THX.A.B,2022: Infiniband HDR; 2023: Quad-rail NVIDIA HDR100 Infiniband
+Interconnect,descriptive,180073,Champollion,2022: Mellanox HDR Infiniband; 2025: Infiniband HDR
+Interconnect,descriptive,180084,Titan,2022: Mellanox HDR Infiniband; 2025: Infiniband HDR
+Interconnect,descriptive,180085,Anvil,2022: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,180090,,2023: InfiniBand HDR 100; 2024: Infiniband NDR200
+Interconnect,descriptive,180122,Lucia,2023: Mellanox HDR Infiniband; 2025: Infiniband HDR
+Interconnect,descriptive,180132,Berzelius2,2023: Octo-rail NVIDIA HDR-100 Infiniband; 2024: Octo-rail NVIDIA HDR100 Infiniband
+Interconnect,descriptive,180161,Marvin (Scalable GPU Partition),2023: Infiniband NDR; 2024: Infiniband NDR200
+Interconnect,descriptive,180170,Pegasus,2023: Infiniband NDR; 2024: Infiniband NDR200
+Interconnect,descriptive,180177,Molecular Simulator,2023: InfiniBand HDR 100; 2024: InfiniBand HDR100
+Interconnect,descriptive,180203,Clementina XXI,2024: Infiniband NDR400; 2025: Infiniband NDR
+Interconnect,descriptive,180233,SNL CTS-2 Stout,2024: Dual-rail Intel Omni-Path; 2025: Cornelis Networks Omni-Path
+Site ID,descriptive,180070,ATOS THX.A.B,2022: 50919; 2023: 50630
+Site ID,descriptive,180071,Noctua 2,2022: 50916; 2023: 49104
+Site ID,descriptive,180171,Explorer-WUS3,2023: 50957; 2024: 50870
+Total Cores,measured,178928,DGX Saturn V,2021: 60512; 2022: 87040
+Total Cores,measured,179940,HiPerGator AI,2021: 138880; 2026: 81648
+Total Cores,measured,179959,Aitken,2021: 175648; 2022: 293936
+Total Cores,measured,179972,Perlmutter,2021: 706304; 2022: 761856; 2024: 888832
+Total Cores,measured,180013,Dardel CPU,2022: 69632; 2023: 131072; 2024: 156672
+Total Cores,measured,180015,Topaze-gpu,2022: 26880; 2024: 42000
+Total Cores,measured,180033,Snellius Phase 1 GPU,2022: 6480; 2023: 12960
+Total Cores,measured,180039,Levante,2022: 308096; 2023: 352000
+Total Cores,measured,180047,Frontier,2022: 8730112; 2023: 8699904; 2025: 9066176
+Total Cores,measured,180048,LUMI,2022: 1110144; 2023: 2220288; 2024: 2752704
+Total Cores,measured,180074,Fritz,2022: 67968; 2023: 71424
+Total Cores,measured,180075,Alex,2022: 31744; 2023: 37696
+Total Cores,measured,180077,ASPIRE 2A (GPU Partition),2022: 31744; 2023: 43648
+Total Cores,measured,180079,Komondor,2022: 24800; 2023: 27776
+Total Cores,measured,180084,Titan,2022: 56544; 2023: 128960; 2025: 153760
+Total Cores,measured,180090,,2023: 21696; 2024: 36864
+Total Cores,measured,180092,Grete,2023: 23312; 2024: 49600
+Total Cores,measured,180126,Dardel GPU,2023: 52864; 2025: 56640
+Total Cores,measured,180170,Pegasus,2023: 13680; 2024: 21600; 2025: 27000
+Total Cores,measured,180173,Gaia,2023: 76032; 2024: 84480
+Total Cores,measured,180174,Gemini,2023: 38016; 2024: 42240
+Total Cores,measured,180177,Molecular Simulator,2023: 120832; 2024: 106496
+Total Cores,measured,180205,Helios CPU,2024: 75264; 2026: 98304
+Total Cores,measured,180229,UltraViolet,2024: 27680; 2025: 18688
+Total Cores,measured,180232,Spartan GPU Partitions,2024: 33408; 2025: 50752
+Total Cores,measured,180233,SNL CTS-2 Stout,2024: 157248; 2025: 170128
+Total Cores,measured,180259,Alps,2024: 1305600; 2025: 2121600
+Total Cores,measured,180271,CEA-HE,2024: 389232; 2025: 548352
+Total Cores,measured,180291,kakaocloud,2024: 160704; 2025: 253952
+Total Cores,measured,180295,CLAIX-2023 (GPU segment),2024: 16560; 2025: 28704
+Total Cores,measured,180307,El Capitan,2025: 11039616; 2026: 11340000
+Total Cores,measured,180339,GMO GPU Cloud,2025: 112128; 2026: 35328
+Total Cores,measured,180344,Kuma,2025: 26240; 2026: 49728
+Total Cores,measured,180350,ARF ACC,2025: 14208; 2026: 26496
+Total Cores,measured,180352,Discovery 6,2025: 822528; 2026: 806208
+Accelerator/Co-Processor Cores,measured,178928,DGX Saturn V,2021.0: 55552.0; 2022.0: 81920.0
+Accelerator/Co-Processor Cores,measured,179940,HiPerGator AI,2021.0: 120960.0; 2026.0: 74592.0
+Accelerator/Co-Processor Cores,measured,179972,Perlmutter,2021.0: 615168.0; 2022.0: 663552.0; 2024.0: 774144.0
+Accelerator/Co-Processor Cores,measured,180015,Topaze-gpu,2022.0: 20736.0; 2024.0: 32400.0
+Accelerator/Co-Processor Cores,measured,180033,Snellius Phase 1 GPU,2022.0: 3888.0; 2023.0: 7776.0
+Accelerator/Co-Processor Cores,measured,180047,Frontier,2022.0: 8138240.0; 2025.0: 8451520.0
+Accelerator/Co-Processor Cores,measured,180048,LUMI,2022.0: 1034880.0; 2023.0: 2069760.0; 2024.0: 2566080.0
+Accelerator/Co-Processor Cores,measured,180075,Alex,2022.0: 27648.0; 2023.0: 32832.0
+Accelerator/Co-Processor Cores,measured,180077,ASPIRE 2A (GPU Partition),2022.0: 27648.0; 2023.0: 38016.0
+Accelerator/Co-Processor Cores,measured,180079,Komondor,2022.0: 21600.0; 2023.0: 24192.0
+Accelerator/Co-Processor Cores,measured,180084,Titan,2022.0: 49248.0; 2023.0: 112320.0; 2025.0: 133920.0
+Accelerator/Co-Processor Cores,measured,180092,Grete,2023.0: 20304.0; 2024.0: 43200.0
+Accelerator/Co-Processor Cores,measured,180126,Dardel GPU,2023.0: 49280.0; 2025.0: 52800.0
+Accelerator/Co-Processor Cores,measured,180170,Pegasus,2023.0: 7920.0; 2024.0: 15840.0; 2025.0: 19800.0
+Accelerator/Co-Processor Cores,measured,180229,UltraViolet,2024.0: 24624.0; 2025.0: 16896.0
+Accelerator/Co-Processor Cores,measured,180232,Spartan GPU Partitions,2024.0: 31104.0; 2025.0: 47520.0
+Accelerator/Co-Processor Cores,measured,180259,Alps,2024.0: 844800.0; 2025.0: 1372800.0
+Accelerator/Co-Processor Cores,measured,180271,CEA-HE,2024.0: 251856.0; 2025.0: 354816.0
+Accelerator/Co-Processor Cores,measured,180291,kakaocloud,2024.0: 139968.0; 2025.0: 221184.0
+Accelerator/Co-Processor Cores,measured,180295,CLAIX-2023 (GPU segment),2024.0: 12144.0; 2025.0: 24288.0
+Accelerator/Co-Processor Cores,measured,180307,El Capitan,2025.0: 9988224.0; 2026.0: 10260000.0
+Accelerator/Co-Processor Cores,measured,180339,GMO GPU Cloud,2025.0: 101376.0; 2026.0: 24576.0
+Accelerator/Co-Processor Cores,measured,180344,Kuma,2025.0: 21120.0; 2026.0: 44352.0
+Accelerator/Co-Processor Cores,measured,180350,ARF ACC,2025.0: 12672.0; 2026.0: 22080.0
+Accelerator/Co-Processor Cores,measured,180352,Discovery 6,2025.0: 532224.0; 2026.0: 521664.0
+Rmax [TFlop/s],measured,178928,DGX Saturn V,2021.0: 3307.0; 2022.0: 3998.0
+Rmax [TFlop/s],measured,179806,MN-3,2021.0: 1822.4; 2022.0: 2179.6
+Rmax [TFlop/s],measured,179912,Guru,2021.0: 16753.0; 2022.0: 18002.8
+Rmax [TFlop/s],measured,179931,IARA,2021.0: 13000.0; 2022.0: 3657.0
+Rmax [TFlop/s],measured,179940,HiPerGator AI,2021.0: 17200.0; 2026.0: 17490.0
+Rmax [TFlop/s],measured,179959,Aitken,2021.0: 5795.3; 2022.0: 9070.0
+Rmax [TFlop/s],measured,179972,Perlmutter,2021.0: 64590.0; 2022.0: 70870.0; 2024.0: 79230.0
+Rmax [TFlop/s],measured,180013,Dardel CPU,2022.0: 2279.4; 2023.0: 4077.88; 2024.0: 5055.33
+Rmax [TFlop/s],measured,180015,Topaze-gpu,2022.0: 2741.0; 2024.0: 5065.0
+Rmax [TFlop/s],measured,180033,Snellius Phase 1 GPU,2022.0: 1818.0; 2023.0: 3603.0
+Rmax [TFlop/s],measured,180039,Levante,2022.0: 6998.79; 2023.0: 10111.0
+Rmax [TFlop/s],measured,180047,Frontier,2022.0: 1102000.0; 2023.0: 1194000.0; 2024.0: 1206000.0; 2025.0: 1353000.0
+Rmax [TFlop/s],measured,180048,LUMI,2022.0: 151900.0; 2023.0: 309100.0; 2024.0: 379700.0
+Rmax [TFlop/s],measured,180050,rzVernal,2022.0: 4096.0; 2023.0: 5401.0
+Rmax [TFlop/s],measured,180052,Tioga,2022.0: 3666.0; 2023.0: 4548.21
+Rmax [TFlop/s],measured,180054,Phoenix - 2022,2022.0: 2074.0; 2023.0: 2134.0
+Rmax [TFlop/s],measured,180057,Tenaya,2022.0: 2861.0; 2023.0: 3411.16
+Rmax [TFlop/s],measured,180073,Champollion,2022.0: 2022.0; 2023.0: 2321.0; 2025.0: 2537.0
+Rmax [TFlop/s],measured,180074,Fritz,2022.0: 2233.04; 2023.0: 3578.03
+Rmax [TFlop/s],measured,180075,Alex,2022.0: 2938.0; 2023.0: 4030.0
+Rmax [TFlop/s],measured,180076,HSUper,2022.0: 2125.83; 2023.0: 2129.92
+Rmax [TFlop/s],measured,180077,ASPIRE 2A (GPU Partition),2022.0: 2861.0; 2023.0: 3328.0
+Rmax [TFlop/s],measured,180079,Komondor,2022.0: 2662.5; 2023.0: 3105.0
+Rmax [TFlop/s],measured,180084,Titan,2022.0: 6291.0; 2023.0: 14240.0; 2025.0: 19530.0
+Rmax [TFlop/s],measured,180090,,2023.0: 5050.1; 2024.0: 9357.4
+Rmax [TFlop/s],measured,180092,Grete,2023.0: 2779.0; 2024.0: 5458.0
+Rmax [TFlop/s],measured,180122,Lucia,2023.0: 2717.0; 2025.0: 2776.0
+Rmax [TFlop/s],measured,180126,Dardel GPU,2023.0: 8259.0; 2025.0: 9895.0
+Rmax [TFlop/s],measured,180128,Leonardo,2023.0: 238700.0; 2024.0: 241200.0
+Rmax [TFlop/s],measured,180161,Marvin (Scalable GPU Partition),2023.0: 2117.0; 2024.0: 2177.0
+Rmax [TFlop/s],measured,180165,Derecho GPU partition,2023.0: 4681.0; 2024.0: 4582.0
+Rmax [TFlop/s],measured,180170,Pegasus,2023.0: 3478.0; 2025.0: 4342.0
+Rmax [TFlop/s],measured,180203,Clementina XXI,2024.0: 3876.39; 2025.0: 5390.15
+Rmax [TFlop/s],measured,180205,Helios CPU,2024.0: 3086.4; 2026.0: 4020.27
+Rmax [TFlop/s],measured,180227,Sol,2024.0: 2423.0; 2025.0: 2546.0
+Rmax [TFlop/s],measured,180229,UltraViolet,2024.0: 2499.0; 2025.0: 5558.0
+Rmax [TFlop/s],measured,180231,LLNL/NNSA CTS-2 Bengal,2024.0: 6134.0; 2025.0: 7196.63
+Rmax [TFlop/s],measured,180232,Spartan GPU Partitions,2024.0: 2140.0; 2025.0: 3863.0
+Rmax [TFlop/s],measured,180233,SNL CTS-2 Stout,2024.0: 8987.13; 2025.0: 9533.44
+Rmax [TFlop/s],measured,180259,Alps,2024.0: 270000.0; 2025.0: 434900.0
+Rmax [TFlop/s],measured,180268,TSUBAME4.0,2024.0: 25460.0; 2025.0: 39620.0
+Rmax [TFlop/s],measured,180271,CEA-HE,2024.0: 57110.0; 2025.0: 90790.0
+Rmax [TFlop/s],measured,180275,Deucalion,2024.0: 3955.5; 2026.0: 4016.9
+Rmax [TFlop/s],measured,180284,rzAdams,2024.0: 19650.0; 2025.0: 24380.0
+Rmax [TFlop/s],measured,180291,kakaocloud,2024.0: 21210.0; 2025.0: 32000.0
+Rmax [TFlop/s],measured,180295,CLAIX-2023 (GPU segment),2024.0: 3771.0; 2025.0: 5238.0
+Rmax [TFlop/s],measured,180307,El Capitan,2025.0: 1742000.0; 2026.0: 1809000.0
+Rmax [TFlop/s],measured,180328,Arka,2025.0: 5937.18; 2026.0: 8281.88
+Rmax [TFlop/s],measured,180344,Kuma,2025.0: 11950.0; 2026.0: 12310.0
+Rmax [TFlop/s],measured,180350,ARF ACC,2025.0: 4363.0; 2026.0: 12094.32
+Rmax [TFlop/s],measured,180352,Discovery 6,2025.0: 118600.0; 2026.0: 164200.0
+Rmax [TFlop/s],measured,180357,JUPITER Booster,2025.0: 793400.0; 2026.0: 1000000.0
+Rmax [TFlop/s],measured,180382,Portage,2025.0: 24100.0; 2026.0: 24500.0
+Rpeak [TFlop/s],measured,178928,DGX Saturn V,2021.0: 4896.512; 2022.0: 7414.78
+Rpeak [TFlop/s],measured,179806,MN-3,2021.0: 3137.87; 2022.0: 3347.58
+Rpeak [TFlop/s],measured,179882,Ohtaka,2021.0: 5120.0; 2022.0: 6881.28
+Rpeak [TFlop/s],measured,179912,Guru,2021.0: 25495.1424; 2022.0: 25495.14
+Rpeak [TFlop/s],measured,179931,IARA,2021.0: 25000.0; 2022.0: 4130.4
+Rpeak [TFlop/s],measured,179940,HiPerGator AI,2021.0: 21314.72; 2026.0: 18998.48
+Rpeak [TFlop/s],measured,179959,Aitken,2021.0: 8329.73; 2022.0: 12493.06
+Rpeak [TFlop/s],measured,179972,Perlmutter,2021.0: 89794.47808; 2022.0: 93750.0; 2024.0: 112997.79
+Rpeak [TFlop/s],measured,180013,Dardel CPU,2022.0: 2506.752; 2023.0: 4718.59; 2024.0: 5640.19
+Rpeak [TFlop/s],measured,180015,Topaze-gpu,2022.0: 3744.0; 2024.0: 6226.32
+Rpeak [TFlop/s],measured,180033,Snellius Phase 1 GPU,2022.0: 3007.07; 2023.0: 6014.13
+Rpeak [TFlop/s],measured,180039,Levante,2022.0: 10276.0; 2023.0: 13798.4
+Rpeak [TFlop/s],measured,180047,Frontier,2022.0: 1685651.46; 2023.0: 1679818.75; 2024.0: 1714814.98; 2025.0: 2055716.99
+Rpeak [TFlop/s],measured,180048,LUMI,2022.0: 214351.87; 2023.0: 428703.74; 2024.0: 531505.15
+Rpeak [TFlop/s],measured,180050,rzVernal,2022.0: 6926.336; 2023.0: 6917.82
+Rpeak [TFlop/s],measured,180052,Tioga,2022.0: 5832.704; 2023.0: 5825.54
+Rpeak [TFlop/s],measured,180057,Tenaya,2022.0: 4374.528; 2023.0: 4369.15
+Rpeak [TFlop/s],measured,180070,ATOS THX.A.B,2022.0: 5003.77; 2023.0: 4982.17
+Rpeak [TFlop/s],measured,180073,Champollion,2022.0: 2522.27; 2023.0: 2522.272; 2025.0: 3118.69
+Rpeak [TFlop/s],measured,180074,Fritz,2022.0: 3384.12; 2023.0: 5452.18
+Rpeak [TFlop/s],measured,180075,Alex,2022.0: 4992.0; 2023.0: 6083.65
+Rpeak [TFlop/s],measured,180077,ASPIRE 2A (GPU Partition),2022.0: 5123.07; 2023.0: 6483.88
+Rpeak [TFlop/s],measured,180079,Komondor,2022.0: 3152.84; 2023.0: 4508.49
+Rpeak [TFlop/s],measured,180084,Titan,2022.0: 7188.48; 2023.0: 16394.77; 2025.0: 24947.81
+Rpeak [TFlop/s],measured,180090,,2023.0: 6539.9; 2024.0: 11199.2
+Rpeak [TFlop/s],measured,180092,Grete,2023.0: 3710.47; 2024.0: 7904.92
+Rpeak [TFlop/s],measured,180122,Lucia,2023.0: 3094.02; 2025.0: 3966.56
+Rpeak [TFlop/s],measured,180126,Dardel GPU,2023.0: 10207.23; 2025.0: 10936.32
+Rpeak [TFlop/s],measured,180128,Leonardo,2023.0: 304465.92; 2024.0: 306311.16
+Rpeak [TFlop/s],measured,180170,Pegasus,2023.0: 6507.07; 2025.0: 8133.84
+Rpeak [TFlop/s],measured,180203,Clementina XXI,2024.0: 5990.87; 2025.0: 12582.91
+Rpeak [TFlop/s],measured,180205,Helios CPU,2024.0: 3352.59; 2026.0: 4418.15
+Rpeak [TFlop/s],measured,180227,Sol,2024.0: 3508.0; 2025.0: 4085.36
+Rpeak [TFlop/s],measured,180229,UltraViolet,2024.0: 4707.02; 2025.0: 8744.86
+Rpeak [TFlop/s],measured,180231,LLNL/NNSA CTS-2 Bengal,2024.0: 6880.0; 2025.0: 8085.5
+Rpeak [TFlop/s],measured,180232,Spartan GPU Partitions,2024.0: 3007.41; 2025.0: 4506.88
+Rpeak [TFlop/s],measured,180233,SNL CTS-2 Stout,2024.0: 10063.87; 2025.0: 10888.19
+Rpeak [TFlop/s],measured,180259,Alps,2024.0: 353748.48; 2025.0: 574841.28
+Rpeak [TFlop/s],measured,180268,TSUBAME4.0,2024.0: 59401.18; 2025.0: 61601.22
+Rpeak [TFlop/s],measured,180271,CEA-HE,2024.0: 112560.0; 2025.0: 171264.0
+Rpeak [TFlop/s],measured,180284,rzAdams,2024.0: 32097.8944; 2025.0: 32097.89
+Rpeak [TFlop/s],measured,180291,kakaocloud,2024.0: 23656.15; 2025.0: 37382.55
+Rpeak [TFlop/s],measured,180295,CLAIX-2023 (GPU segment),2024.0: 12311.1; 2025.0: 9634.78
+Rpeak [TFlop/s],measured,180307,El Capitan,2025.0: 2746376.09; 2026.0: 2821104.0
+Rpeak [TFlop/s],measured,180328,Arka,2025.0: 7404.75; 2026.0: 10609.0
+Rpeak [TFlop/s],measured,180350,ARF ACC,2025.0: 6545.28; 2026.0: 18817.68
+Rpeak [TFlop/s],measured,180352,Discovery 6,2025.0: 222861.54; 2026.0: 218438.74
+Rpeak [TFlop/s],measured,180357,JUPITER Booster,2025.0: 930000.0; 2026.0: 1226280.64
+Power (kW),measured,179806,MN-3,2021.0: 61.36; 2022.0: 53.29
+Power (kW),measured,179912,Guru,2021.0: 15414.0; 2022.0: 3296.0
+Power (kW),measured,179959,Aitken,2021.0: 1401.0; 2022.0: 2010.1
+Power (kW),measured,179972,Perlmutter,2021.0: 2528.0; 2022.0: 2589.0; 2024.0: 2945.0
+Power (kW),measured,180033,Snellius Phase 1 GPU,2022.0: 62.59; 2023.0: 205.35
+Power (kW),measured,180047,Frontier,2022.0: 21100.0; 2023.0: 22703.0; 2024.0: 22786.0; 2025.0: 24607.0
+Power (kW),measured,180048,LUMI,2022.0: 2942.13; 2023.0: 6015.77; 2024.0: 7106.82
+Power (kW),measured,180054,Phoenix - 2022,2022.0: 69.31; 2023.0: 68.71
+Power (kW),measured,180073,Champollion,2022.0: nan; 2023.0: 60.2; 2025.0: 59.63
+Power (kW),measured,180074,Fritz,2022.0: 417.64; 2023.0: 671.97
+Power (kW),measured,180075,Alex,2022.0: 140.72; 2023.0: 178.97
+Power (kW),measured,180076,HSUper,2022.0: 400.6; 2023.0: 394.7
+Power (kW),measured,180090,,2023.0: 834.04; 2024.0: 1212.51
+Power (kW),measured,180092,Grete,2023.0: 99.81; 2024.0: 205.62
+Power (kW),measured,180126,Dardel GPU,2023.0: 146.2; 2025.0: 167.71
+Power (kW),measured,180128,Leonardo,2023.0: 7404.4; 2024.0: 7493.74
+Power (kW),measured,180170,Pegasus,2023.0: 78.94; 2024.0: 67.87; 2025.0: 130.41
+Power (kW),measured,180205,Helios CPU,2024.0: 453.8; 2026.0: 598.92
+Power (kW),measured,180259,Alps,2024.0: 5194.0; 2025.0: 7124.0
+Power (kW),measured,180268,TSUBAME4.0,2024.0: 732.06; 2025.0: 815.82
+Power (kW),measured,180271,CEA-HE,2024.0: 1207.0; 2025.0: 1770.0
+Power (kW),measured,180275,Deucalion,2024.0: 365.21; 2026.0: 371.72
+Power (kW),measured,180295,CLAIX-2023 (GPU segment),2024.0: 155.76; 2025.0: 154.95
+Power (kW),measured,180307,El Capitan,2025.0: 29580.98; 2026.0: 29684.62
+Power (kW),measured,180328,Arka,2025.0: 1235.8; 2026.0: 2016.9
+Power (kW),measured,180344,Kuma,2025.0: 274.36; 2026.0: 291.92
+Power (kW),measured,180350,ARF ACC,2025.0: 83.03; 2026.0: 238.87
+Power (kW),measured,180357,JUPITER Booster,2025.0: 13088.23; 2026.0: 15793.81
+Power (kW),measured,180382,Portage,2025.0: 371.48; 2026.0: 369.66
+Energy Efficiency [GFlops/Watts],measured,179806,MN-3,2021.0: 29.70013038; 2022.0: 40.90073184
+Energy Efficiency [GFlops/Watts],measured,179912,Guru,2021.0: 1.08686908; 2022.0: 5.462014563
+Energy Efficiency [GFlops/Watts],measured,179959,Aitken,2021.0: 4.136545325; 2022.0: 4.512213323
+Energy Efficiency [GFlops/Watts],measured,179972,Perlmutter,2021.0: 25.54984177; 2022.0: 27.37350328; 2024.0: 26.90322581
+Energy Efficiency [GFlops/Watts],measured,180033,Snellius Phase 1 GPU,2022.0: 29.04617351; 2023.0: 17.54565376
+Energy Efficiency [GFlops/Watts],measured,180047,Frontier,2022.0: 52.22748815; 2023.0: 52.59216844; 2024.0: 52.92723602; 2025.0: 54.98435405
+Energy Efficiency [GFlops/Watts],measured,180048,LUMI,2022.0: 51.62926179; 2023.0: 51.38161865; 2024.0: 53.42755269
+Energy Efficiency [GFlops/Watts],measured,180051,Adastra,2022.0: 50.02821548; 2023.0: 58.0211675
+Energy Efficiency [GFlops/Watts],measured,180054,Phoenix - 2022,2022.0: 29.92353196; 2023.0: 31.05807015
+Energy Efficiency [GFlops/Watts],measured,180073,Champollion,2022.0: nan; 2023.0: 38.55481728; 2025.0: 42.54569847
+Energy Efficiency [GFlops/Watts],measured,180074,Fritz,2022.0: 5.346805862; 2023.0: 5.324687114
+Energy Efficiency [GFlops/Watts],measured,180075,Alex,2022.0: 26.7583024; 2023.0: 22.5177404
+Energy Efficiency [GFlops/Watts],measured,180076,HSUper,2022.0: 5.306615077; 2023.0: 5.396300988
+Energy Efficiency [GFlops/Watts],measured,180085,Anvil,2022.0: 0.004498863636; 2023.0: 4.498863636
+Energy Efficiency [GFlops/Watts],measured,180090,,2023.0: 6.054985372; 2024.0: 7.71737965
+Energy Efficiency [GFlops/Watts],measured,180092,Grete,2023.0: 27.84290151; 2024.0: 34.64659073
+Energy Efficiency [GFlops/Watts],measured,180126,Dardel GPU,2023.0: 56.49110807; 2025.0: 59.00065589
+Energy Efficiency [GFlops/Watts],measured,180128,Leonardo,2023.0: 32.23758846; 2024.0: 32.1868653
+Energy Efficiency [GFlops/Watts],measured,180137,Barnard,2023.0: 5.699195811; 2026.0: 5.688557028
+Energy Efficiency [GFlops/Watts],measured,180161,Marvin (Scalable GPU Partition),2023.0: 23.33039453; 2024.0: 23.99162442
+Energy Efficiency [GFlops/Watts],measured,180170,Pegasus,2023.0: 40.44844185; 2024.0: 41.12273464
+Energy Efficiency [GFlops/Watts],measured,180205,Helios CPU,2024.0: 6.801234024; 2026.0: 6.712532559
+Energy Efficiency [GFlops/Watts],measured,180217,AOBA-S,2024.0: 0.01239982431; 2025.0: 12.39982431
+Energy Efficiency [GFlops/Watts],measured,180233,SNL CTS-2 Stout,2024.0: 6.027019596; 2025.0: 6.393390292
+Energy Efficiency [GFlops/Watts],measured,180259,Alps,2024.0: 51.98305737; 2025.0: 61.04716451
+Energy Efficiency [GFlops/Watts],measured,180268,TSUBAME4.0,2024.0: 34.77857006; 2025.0: 48.56463436
+Energy Efficiency [GFlops/Watts],measured,180271,CEA-HE,2024.0: 47.31565866; 2025.0: 51.29378531
+Energy Efficiency [GFlops/Watts],measured,180275,Deucalion,2024.0: 10.83075491; 2026.0: 10.80625202
+Energy Efficiency [GFlops/Watts],measured,180295,CLAIX-2023 (GPU segment),2024.0: 24.21032357; 2025.0: 39.86604764
+Energy Efficiency [GFlops/Watts],measured,180307,El Capitan,2025.0: 58.88919164; 2026.0: 60.94064873
+Energy Efficiency [GFlops/Watts],measured,180328,Arka,2025.0: 4.804321088; 2026.0: 4.106242253
+Energy Efficiency [GFlops/Watts],measured,180344,Kuma,2025.0: 54.95852187; 2026.0: 52.9791747
+Energy Efficiency [GFlops/Watts],measured,180350,ARF ACC,2025.0: 52.54727207; 2026.0: 50.63138946
+Energy Efficiency [GFlops/Watts],measured,180357,JUPITER Booster,2025.0: 60.61935036; 2026.0: 63.31594466
+Energy Efficiency [GFlops/Watts],measured,180382,Portage,2025.0: 64.8756326; 2026.0: 66.27711952
+Energy Efficiency [GFlops/Watts],measured,180392,,2025.0: 8.034541906; 2026.0: 8.027894332
